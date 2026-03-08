@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="CSS/Profile.css" />
+    <title>Profile Page</title>
+    <link rel="icon" type="image/png" href="Images/TP Unite Logo.png" />
+
+</head>
+
+
+
+
+<body>
+
+    <nav>
+
+        <a href="Homepage.html">
+            <img src="Images/TP Unite Logo.png" class="logo">
+        </a>
+        <ul>
+            <li><a href="#">About us</a></li>
+        </ul>
+        <a href="Profile.html">
+            <img src="Images/settings.png" class="Settings">
+        </a>
+
+        <div id="UserProfile">
+
+            <img src="Images/user (1).png" class="UserPicture" onclick="ToggleMenu()">
+
+            <div class="Sub-Menu-Wrap" id="SubMenu">
+                <div class="Sub-Menu">
+                    <div class="user-info">
+                        <img src="Images/user (1).png" alt="">
+                        <h3>Not Logged in</h3>
+                    </div>
+                    <hr>
+
+                    <a href="Login-Cognito.html" class="sub-menu-link">
+                        <img src="Images/login.png" alt="">
+                        <p>Login Today!</p>
+                        <span>></span>
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+    </nav>
+
+    <div class="Popup" id="Popup1">
+        <div id="Content" class="Content">
+            <!-- <h1>Edit Profile</h1>
+            <div class = "Image">
+                <img src = "user (1).png" alt = "">
+            </div>
+            <input type="file" id="file">
+            <label class="ChoosePicture" for="file">Choose Picture</label>
+
+            <div class="Button_Delete">
+                <button onclick="">Delete Image</button>
+            </div>
+
+            <div class="Button_Cancel">
+                <button onclick="TogglePopUp()">Cancel</button>
+            </div> -->
+        </div>
+    </div>
+
+
+    <div id="User_Information">
+
+        <!-- <div class="User_Photo">
+            <img class="UserProfile" src="user (1).png" alt="">
+        </div>
+
+        <div class="User_MetaData">
+            <div id="Username">
+                <h1>Allen Tan</h1>
+                <img class="editUsername" src="Edit.png" alt="">
+            </div>
+            <p class = "Email">AllenTan369.gmail.com</p>
+            <div class="Button">
+                <button onclick="">Logout</button>
+            </div>
+        </div> -->
+    </div>
+
+
+    <div class="Favourites">
+        <div class="Main_Box">
+
+            <div class="Title_Box">
+                <div class="Title_Text">
+                    <img class="Favourites_Image" src="Images/heart (1).png" alt="">
+                    <h2 class="Favourites_Title">Favourites</h2>
+                </div>
+
+                <div id="DynamicFavourites">
+
+                    <div class="Default_Box">
+                        <img class="Login_Illustration" src="Images/Fans-amico.png" alt="">
+                        <h3 class="Default_Text">Support your favourite TP Team today!</h3>
+                        <a href="Favourite.html">
+                            <button class="Default_Button">SIUUU</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="Profile.js"></script>
+</body>

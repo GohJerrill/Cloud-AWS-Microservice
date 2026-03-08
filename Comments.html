@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="CSS/Comments.css" />
+    <title>Comments</title>
+    <link rel="icon" type="image/png" href="Images/TP Unite Logo.png" />
+
+</head>
+
+
+
+
+<body>
+
+    <nav>
+
+        <a href="Homepage.html">
+            <img src="Images/TP Unite Logo.png" class="logo">
+        </a>
+        <ul>
+            <li><a href="#">About us</a></li>
+        </ul>
+        <a href="Profile.html">
+            <img src="Images/settings.png" class="Settings">
+        </a>
+
+        <div id="UserProfile">
+
+            <img src="Images/user (1).png" class="UserPicture" onclick="ToggleMenu()">
+
+            <div class="Sub-Menu-Wrap" id="SubMenu">
+                <div class="Sub-Menu">
+                    <div class="user-info">
+                        <img src="Images/user (1).png" alt="">
+                        <h3>Not Logged in</h3>
+                    </div>
+                    <hr>
+
+                    <a href="Login-Cognito.html" class="sub-menu-link">
+                        <img src="Images/login.png" alt="">
+                        <p>Login Today!</p>
+                        <span>></span>
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <div class="Main_Box">
+
+        <div id="Match_Container">
+
+        </div>
+
+    </div>
+
+    <div class="Extra_Buttons_box">
+        <button class="Passive" onclick="NavigatePredictions()">Predictions</button>
+        <button class="Active">Comments</button>
+
+    </div>
+
+
+    <div class="Comment_Box">
+
+        <div class="Comment_Info">
+
+            <p class="Comment_title">Comments</p>
+
+            <div class="Filter_DropDown">
+
+                <label for="Filter">Filter By: </label>
+                <select class="Filter" name="Filter" id="Filter" onchange="GetCommentsByMatch(Match_Id)">
+                    <option selected>All</option>
+                    <option>Most Likes</option>
+                    <option>Oldest</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div id="UserPostComment">
+            <!-- <h1 class="Username">Allen Tan</h1>
+
+            <div class="Post">
+                <img class="User_Profile" src="user (1).png" alt="">
+                <input type="text" class="PostComment" placeholder="Type Something Amazing...">
+                <div class="Button">
+                    <button>Post</button>
+                </div>
+            </div> -->
+
+        </div>
+
+
+        <div id="Comments">
+
+            <!-- <div class = "Default">
+                <img src = "Default Comments.png" alt = "">
+                <h3 class = "Default_text">No Comments posted. Be the first today!</h3>
+            </div> -->
+
+
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="Comments.js"></script>
+</body>
+
+
+
+
+</html>

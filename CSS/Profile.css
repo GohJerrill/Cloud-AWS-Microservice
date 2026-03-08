@@ -1,0 +1,516 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+body {
+    background: #eceaff;
+    display: none;
+}
+
+
+
+nav {
+    background-color: black;
+    width: 1300px;
+    padding: 10px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+
+}
+
+.logo {
+    width: 120px;
+}
+
+.Settings {
+    width: 55px;
+}
+
+.UserPicture {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+nav ul {
+    width: 100vh;
+    text-align: right;
+}
+
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 10px;
+}
+
+nav ul li a {
+    font-weight: 800;
+    font-size: 25px;
+    color: white;
+    font-family: 'Montserrat';
+    text-decoration: none;
+    padding-bottom: 100px;
+}
+
+.Sub-Menu-Wrap {
+    z-index: 1000;
+    position: absolute;
+    top: 100%;
+    right: 5%;
+    width: 320px;
+    max-height: 0px;
+    overflow: hidden;
+    transition: max-height 0.5s;
+}
+
+.Sub-Menu-Wrap.open-menu {
+    max-height: 415px;
+}
+
+
+
+.Sub-Menu {
+    border-radius: 20px;
+    background: black;
+    padding: 20px;
+    margin: 10px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+}
+
+.user-info h3 {
+    color: white;
+    font-family: 'Montserrat';
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.user-info img {
+    width: 60px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.Sub-Menu hr {
+    border: 0;
+    height: 1px;
+    width: 100%;
+    background: #ccc;
+    margin: 15px 0 10px;
+}
+
+.sub-menu-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #525252;
+    margin: 12px 0;
+}
+
+.sub-menu-link p {
+    font-family: 'Montserrat';
+    color: white;
+    font-weight: 400;
+    width: 100%;
+
+}
+
+.sub-menu-link img {
+    width: 40px;
+    /* background: #e5e5e5;
+    border-radius: 50%; */
+    padding: 8px;
+    margin-right: 15px;
+}
+
+.sub-menu-link span {
+    font-size: 22px;
+    font-family: 'Montserrat';
+    color: #e5e5e5;
+    transition: transform 0.5s;
+}
+
+.sub-menu-link:hover span {
+    transform: translateX(5px);
+}
+
+.sub-menu-link:hover p {
+    font-weight: 800;
+}
+
+#User_Information {
+    margin-top: 30px;
+    margin-left: 575px;
+    display: flex;
+}
+
+.UserProfile {
+    border-radius: 50%;
+    margin-top: 15px;
+    margin-right: 25px;
+    width: 110px;
+    height: 110px;
+}
+
+#Username {
+    display: flex;
+}
+
+#Username h1 {
+    font-family: 'Montserrat';
+    font-size: 30px;
+    font-weight: 800;
+}
+
+#editUsername {
+    cursor: pointer;
+    margin-left: 12px;
+    margin-top: 17px;
+    width: 40px;
+    height: 40px;
+}
+
+#editUsername:hover {
+    transform: scale(1.2);
+}
+
+.User_MetaData .Email {
+    margin-top: -5px;
+    font-family: 'Montserrat';
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.Button button {
+    font-family: "Montserrat";
+    padding: 7px 20px;
+    background-color: #cb0000;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.4s;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    cursor: pointer;
+}
+
+/* Button to change name */
+
+
+
+.Edit_Baby {
+    margin-bottom: 20px;
+    display: flex;
+}
+
+.Edit_Baby input {
+    background-color: transparent;
+    outline: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-right: 10px;
+    justify-content: flex-start;
+    width: 200px;
+    border: none;
+    border-bottom: 3px solid black;
+    padding-left: 8px;
+    padding-bottom: 5px;
+    font-size: 15px;
+    font-family: "Montserrat";
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+}
+
+
+.Edit_Baby input:focus {
+    outline: none;
+    text-decoration: none;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #F0705A;
+
+}
+
+.Edit_Baby .Button button {
+    margin-top: 10px;
+    font-family: "Montserrat";
+    padding: 10px 30px;
+    margin-left: 10px;
+    background-color: #F0705A;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.4s;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    cursor: pointer;
+}
+
+.Button button:hover {
+    transform: scale(1.15);
+}
+
+
+.Edit_Baby .ButtonCancel button {
+    margin-top: 10px;
+    font-family: "Montserrat";
+    padding: 10px 20px;
+    margin-left: 10px;
+    background-color: #000000;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.4s;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    cursor: pointer;
+
+}
+
+.Edit_Profile {
+    cursor: pointer;
+    margin-top: 3px;
+    margin-left: 35px;
+    color: blue;
+    font-family: "Montserrat";
+    font-size: 15px;
+    font-weight: 600;
+
+}
+
+
+/* =========================== Favourites BABY =============================================== */
+
+.Favourites a {
+    text-decoration: none;
+}
+
+.Favourites .Main_Box {
+    position: sticky;
+    border-radius: 20px;
+    margin-top: 25px;
+    margin-left: 430px;
+    border: 2px solid black;
+    background-color: rgb(255, 255, 255);
+    height: 500px;
+    width: 600px;
+    transition: 0.1s ease-in-out;
+}
+
+.Favourites .Main_Box:hover {
+    cursor: pointer;
+
+}
+
+.Main_Box .Title_Box {
+    position: absolute;
+    width: 600px;
+    height: 105px;
+    border-radius: 20px 20px 0 0;
+    background-color: rgb(0, 0, 0);
+    ;
+}
+
+.Title_Text {
+    display: flex;
+    padding-top: 10px;
+    margin-left: 200px;
+
+}
+
+.Favourites_Image {
+    margin-right: 10px;
+    margin-top: 28px;
+    height: 30px;
+    width: 30px;
+}
+
+.Favourites_Title {
+    color: white;
+    font-family: "Montserrat";
+    font-size: 30px;
+}
+
+.Favourite_Team {
+    display: flex;
+    margin-top: 23px;
+    padding-top: 15px;
+    padding-left: 25px;
+
+}
+
+.Team_Logo {
+    width: 50px;
+    height: 50px
+}
+
+.Favourite_Team h2 {
+    line-height: 17px;
+    font-weight: 400;
+    margin-left: 10px;
+    color: black;
+    font-family: "Montserrat";
+    font-size: 20px;
+
+}
+
+.Login_Illustration {
+    margin-top: 30px;
+    margin-left: 210px;
+    height: 175px;
+    width: 175px;
+}
+
+.Default_Text {
+    color: black;
+    padding: 8px;
+    text-align: center;
+    font-size: 18px;
+    font-family: 'Montserrat';
+}
+
+.Default_Button {
+    margin-left: 210px;
+    font-weight: 700;
+    font-family: 'Montserrat';
+    padding: 10px 50px;
+    color: white;
+    font-size: 16px;
+    background-color: #F0705A;
+    border-radius: 25px;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+    margin-top: 30px;
+    margin-top: 15px;
+    border: 2px solid #F0705A;
+    cursor: pointer;
+}
+
+.Default_Button:hover {
+    background-color: transparent;
+    color: black;
+}
+
+#DynamicFavourites {
+    max-height: 395px;
+    overflow-y: auto;
+    padding-right: 10px;
+    margin-top: 10px;
+
+}
+
+
+#DynamicFavourites::-webkit-scrollbar {
+    width: 8px;
+}
+
+#DynamicFavourites::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+}
+
+.Popup .Content {
+    border-radius: 25px;
+    border: 2px solid black;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    background: white;
+    width: 415px;
+    height: 400px;
+    z-index: 2;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+.Popup .Content h1 {
+    font-family: "Montserrat";
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.Popup .Content input {
+    display: none
+}
+
+.Popup .Content .ChoosePicture {
+    cursor: pointer;
+    font-family: "Montserrat";
+    font-weight: 600;
+    font-size: 15px;
+    color:blue;
+
+}
+
+.Popup.active .Content {
+    transition: all 300ms ease-in-out;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.Popup.active .Content img{
+    border-radius: 50%;
+    height: 125px;
+    width: 125px;
+}
+
+.Button_Delete button {
+    margin-top: 15px;
+    font-family: "Montserrat";
+    padding: 10px 30px;
+    background-color: #d40000;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.4s;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    cursor: pointer;
+}
+
+.Button_Delete button:hover {
+    transform: scale(1.15);
+}
+
+.Button_Cancel button {
+    margin-top: 10px;
+    font-family: "Montserrat";
+    padding: 10px 30px;
+    background-color: #000000;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.4s;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    cursor: pointer;
+}
+
+.Button_Cancel button:hover {
+    transform: scale(1.15);
+}
+
+#Error_Text{
+    display: none;
+    font-family: "Montserrat";
+    font-size: 13px;
+    font-weight: 700;
+    color:red;
+}
+

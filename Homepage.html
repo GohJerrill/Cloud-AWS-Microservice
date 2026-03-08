@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <link rel="stylesheet" href= "Homepage.css" />
+    <title>HomePage</title>
+    <link rel="icon" type="image/png" href="Images/TP Unite Logo.png" />
+</head>
+
+<body>
+
+    <nav>
+        <a href="Homepage.html">
+            <img src="Images/TP Unite Logo.png" class="logo">
+        </a>
+        <ul>
+            <li><a href="#">About us</a></li>
+        </ul>
+        
+        <a href="Profile.html">
+            <img src="Images/settings.png" class="Settings">
+        </a>
+
+        <div id="UserProfile">
+
+            <img src="Images/user (1).png" class="UserPicture" onclick="ToggleMenu()">
+
+            <div class="Sub-Menu-Wrap" id="SubMenu">
+
+                <div class="Sub-Menu">
+                    
+                    <div class="user-info">
+                        <img src="Images/user (1).png" alt="">
+                        <h3>Not Logged in</h3>
+                    </div>
+                    <hr>
+
+                    <a href="Login-Cognito.html" class="sub-menu-link">
+                        <img src="Images/login.png" alt="">
+                        <p>Login Today!</p>
+                        <span>></span>
+                    </a>
+
+                </div>
+            </div>
+
+
+
+
+        </div>
+
+    </nav>
+
+    <div class="Main_Flex">
+
+
+        <div class="FilterBox_Matches">
+            <h1 class="Title">View TP CCA Matches Today!</h1>
+
+            <div class="FilterBox">
+                <div id="Slider">
+                    <input type="Radio" name="slider" id="slide1" data-week="11" checked>
+                    <input type="Radio" name="slider" id="slide2" data-week="12">
+                    <input type="Radio" name="slider" id="slide3" data-week="13">
+                    <input type="Radio" name="slider" id="slide4" data-week="14">
+                    <input type="Radio" name="slider" id="slide5" data-week="15">
+                    <input type="Radio" name="slider" id="slide6" data-week="16">
+                    <input type="Radio" name="slider" id="slide7" data-week="17">
+
+                    <div id="slides">
+                        <div id="overflow">
+                            <div class="inner">
+
+
+                                <div class="slide slide_1">
+                                    <div class="slide-content">
+                                        <h2>Week 11</h2>
+                                        <p>30 June - 4 July</p>
+                                    </div>
+                                </div>
+
+                                <div class="slide slide_2">
+                                    <div class="slide-content">
+                                        <h2>Week 12</h2>
+                                        <p>7 July - 11 July</p>
+                                    </div>
+                                </div>
+
+                                <div class="slide slide_3">
+                                    <div class="slide-content">
+                                        <h2>Week 13</h2>
+                                        <p>14 July - 18 July</p>
+                                    </div>
+                                </div>
+
+                                <div class="slide slide_4">
+                                    <div class="slide-content">
+                                        <h2>Week 14</h2>
+                                        <p>21 July - 25 July</p>
+                                    </div>
+                                </div>
+
+                                <div class="slide slide_5">
+                                    <div class="slide-content">
+                                        <h2>Week 15</h2>
+                                        <p>28 July - 1 August</p>
+                                    </div>
+                                </div>
+
+                                <div class="slide slide_6">
+                                    <div class="slide-content">
+                                        <h2>Week 16</h2>
+                                        <p>4 August - 8 August</p>
+                                    </div>
+                                </div>
+
+                                <div class="slide slide_7">
+                                    <div class="slide-content">
+                                        <h2>Week 17</h2>
+                                        <p>11 August - 15 August</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="controls">
+                        <label for="slide1"></label>
+                        <label for="slide2"></label>
+                        <label for="slide3"></label>
+                        <label for="slide4"></label>
+                        <label for="slide5"></label>
+                        <label for="slide6"></label>
+                        <label for="slide7"></label>
+                    </div>
+                </div>
+                <hr>
+                <div class="Button_Group">
+                    <button class="button active" data-filters="Upcoming">Upcoming</button>
+                    <button class="button" data-filters="Live">Live</button>
+                    <button class="button" data-filters="Full-Time">Full-Time</button>
+                </div>
+
+            </div>
+
+            <!-- Dynamic Matches -->
+            <h1 class="Matches_Title">Matches</h1>
+
+            <div id="NoMatches">
+                <img class="Sleep" src="Images/Sleep analysis-amico.png" alt="">
+                <h2 class="Baby">No Matches at this timing! Check back again another time</h2>
+            </div>
+
+
+
+
+            <div class="BRUH" id="Dynamic_Matches">
+
+
+            </div>
+
+
+        </div>
+
+        <div class= "Favourites">
+                <div class="Main_Box">
+
+                    <div class="Title_Box">
+                        <div class="Title_Text">
+                            <img class="Favourites_Image" src="Images/heart (1).png" alt="">
+                            <h2 class="Favourites_Title">Favourites</h2>
+                        </div>
+
+                        <div id="DynamicFavourites">
+
+                            <div class="Default_Box">
+                                <img class="Login_Illustration" src="Images/Login-amico.png" alt="">
+                                <h3 class="Default_Text">Log in today to support your favourite Team in TP!</h3>
+                                <a href="Login-Cognito.html">
+                                    <button class="Default_Button">Log In!</button>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--========================================================================-->
+
+
+
+
+    <script src="Homepage.js"></script>
+
+</body>
+
+</html>

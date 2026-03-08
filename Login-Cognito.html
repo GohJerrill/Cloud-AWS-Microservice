@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <link rel="stylesheet" href="CSS/style.css" />
+  <title>Login</title>
+  <link rel="icon" type="image/png" href="Images/TP Unite Logo.png" />
+</head>
+
+<body>
+
+  <div class="container" id="container">
+    <div class="form-container sign-up">
+      <form>
+        <h1 class="title">Create Account</h1>
+        <input type="text" id="Name" name="Name" placeholder="Username" required />
+        <input type="email" id="Email" name="Email" placeholder="Email" required />
+        <div class="password_Wrapper">
+          <input type="password" id="Password" class="PasswordField" name="Password" placeholder="Password" required />
+          <i id="TogglePassword" class="fa-solid fa-eye"></i>
+        </div>
+
+        <!-- ADD PASSWORD STRENGTH CHECKER HERE -->
+        <div class="Content">
+          <p>Password must contain</p>
+          <ul class="Requirement-List">
+            <li>
+              <i class="fa-solid fa-circle"></i>
+              <span>At least 8 characters long</span>
+            </li>
+
+            <li>
+              <i class="fa-solid fa-circle"></i>
+              <span>At least 1 number (0...9)</span>
+            </li>
+
+            <li>
+              <i class="fa-solid fa-circle"></i>
+              <span>At least 1 lowercase letter (a...z)</span>
+            </li>
+
+            <li>
+              <i class="fa-solid fa-circle"></i>
+              <span>At least 1 Uppercase Letter (A...Z)</span>
+            </li>
+
+            <li>
+              <i class="fa-solid fa-circle"></i>
+              <span>At least 1 special symbol (!...$)</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- ----------------------------------------------------->
+        <p id="Error_Text"></p>
+        <button class="Button" id="Register_Button">Register</button>
+        <div class="Spinner" id="Spinner"></div>
+
+      </form>
+    </div>
+    <div class="form-container sign-in">
+      <a href = "Homepage.html">
+        <img class="back_Button" src="Images/back.png" width="60" height="60">
+      </a>
+      <form>
+        <h1 class="title">Sign In</h1>
+        <input type="email" id="Login_Email" placeholder="Email" />
+        <div class="password_Wrapper">
+          <input type="password" id="Login_Password" class="PasswordField" name="Password" placeholder="Password" required />
+          <i id="TogglePassword_Login" class="fa-solid fa-eye"></i>
+        </div>
+        <p id="Error_Login"></p>
+        <button id="Login_Button">Login</button>
+        <div class="Spinner_Login" id="Spinner_Login"></div>
+      </form>
+    </div>
+    <div class="toggle-container">
+      <div class="toggle">
+        <div class="toggle-panel toggle-left">
+          <img class="Logo" src="Images/TP Unite Logo.png" width="250" height="250">
+          <h1>TP Unite</h1>
+          <p>Hello brothers and sisters, TP Unite is a platform where students can connect, grow and learn through
+            sports! Already have an account? Login Here!</p>
+          <button class="hidden" id="login">Login</button>
+        </div>
+        <div class="toggle-panel toggle-right">
+          <img class="Logo" src="Images/TP Unite Logo.png" width="250" height="250">
+          <h1>Welcome back brother!</h1>
+          <p>
+            Register your account here using your email! Don't have an account yet? No worries create one here!
+          </p>
+          <button class="hidden" id="register">Create account</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="Admin.js"></script>
+</body>
+
+</html>

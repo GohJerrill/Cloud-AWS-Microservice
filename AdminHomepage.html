@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <link rel="stylesheet" href="AdminHomepage.css" />
+    <title>HomePage</title>
+    <link rel="icon" type="image/png" href="Images/TP Unite Logo.png" />
+</head>
+
+<body>
+
+    <nav>
+        <a href="Homepage.html">
+            <img src="Images/TP Unite Logo.png" class="logo">
+        </a>
+        <ul>
+            <li><a href="#">About us</a></li>
+        </ul>
+
+        <a href="Profile.html">
+            <img src="Images/settings.png" class="Settings">
+
+        </a>
+
+        <div id="UserProfile">
+
+            <img src="Images/user (1).png" class="UserPicture" onclick="ToggleMenu()">
+
+            <div class="Sub-Menu-Wrap" id="SubMenu">
+
+                <div class="Sub-Menu">
+
+                    <div class="user-info">
+                        <img src="Images/user (1).png" alt="">
+                        <h3>Not Logged in</h3>
+                    </div>
+                    <hr>
+
+                    <a href="Login-Cognito.html" class="sub-menu-link">
+                        <img src="Images/login.png" alt="">
+                        <p>Login Today!</p>
+                        <span>></span>
+                    </a>
+
+                </div>
+            </div>
+
+
+
+
+        </div>
+
+    </nav>
+
+    <div class="Main_Flex">
+
+
+        <div class="FilterBox_Matches">
+            <h1 class="Title">View TP CCA Matches Today!</h1>
+
+            <div class="FilterBox">
+                <div id="Slider">
+                    <input type="Radio" name="slider" id="slide1" data-week="11" checked>
+                    <input type="Radio" name="slider" id="slide2" data-week="12">
+                    <input type="Radio" name="slider" id="slide3" data-week="13">
+                    <input type="Radio" name="slider" id="slide4" data-week="14">
+                    <input type="Radio" name="slider" id="slide5" data-week="15">
+                    <input type="Radio" name="slider" id="slide6" data-week="16">
+                    <input type="Radio" name="slider" id="slide7" data-week="17">
+
+                    <div id="slides">
+                        <div id="overflow">
+                            <div class="inner">
+
+
+                                <div class="slide slide_1">
+                                    <div class="slide-content">
+                                        <h2>Week 11</h2>
+                                        <p>30 June - 4 July</p>
+                                    </div>
+                                </div>
+
+                                <div class="slide slide_2">
+                                    <div class="slide-content">
+                                        <h2>Week 12</h2>
+                                        <p>7 July - 11 July</p>
+                                    </div>
+                                </div>
+
+                                <div class="slide slide_3">
+                                    <div class="slide-content">
+                                        <h2>Week 13</h2>
+                                        <p>14 July - 18 July</p>
+                                    </div>
+                                </div>
+
+                                <div class="slide slide_4">
+                                    <div class="slide-content">
+                                        <h2>Week 14</h2>
+                                        <p>21 July - 25 July</p>
+                                    </div>
+                                </div>
+
+                                <div class="slide slide_5">
+                                    <div class="slide-content">
+                                        <h2>Week 15</h2>
+                                        <p>28 July - 1 August</p>
+                                    </div>
+                                </div>
+
+                                <div class="slide slide_6">
+                                    <div class="slide-content">
+                                        <h2>Week 16</h2>
+                                        <p>4 August - 8 August</p>
+                                    </div>
+                                </div>
+
+                                <div class="slide slide_7">
+                                    <div class="slide-content">
+                                        <h2>Week 17</h2>
+                                        <p>11 August - 15 August</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="controls">
+                        <label for="slide1"></label>
+                        <label for="slide2"></label>
+                        <label for="slide3"></label>
+                        <label for="slide4"></label>
+                        <label for="slide5"></label>
+                        <label for="slide6"></label>
+                        <label for="slide7"></label>
+                    </div>
+                </div>
+                <hr>
+                <div class="Button_Group">
+                    <button class="button active" data-filters="Upcoming">Upcoming</button>
+                    <button class="button" data-filters="Live">Live</button>
+                    <button class="button" data-filters="Full-Time">Full-Time</button>
+                </div>
+
+            </div>
+
+            <!-- Dynamic Matches -->
+            <h1 class="Matches_Title">Matches</h1>
+
+            <div id="NoMatches">
+                <img class="Sleep" src="Images/Sleep analysis-amico.png" alt="">
+                <h2 class="Baby">No Matches at this timing! Check back again another time</h2>
+            </div>
+
+
+
+
+            <div class="BRUH" id="Dynamic_Matches">
+
+
+            </div>
+
+
+        </div>
+
+        <div class="Favourites">
+
+            <div class="Main_Box">
+                <h1 id="AddName">Add for Week 11</h1>
+
+                <form action="#">
+
+                    <div class="Team_Details">
+
+                        <div class="Input_Box">
+                            <span class="Details">TP Team</span>
+                            <input id="tp-id" type="number" placeholder="TP team ID" required>
+                        </div>
+
+                        <div class="Input_Box">
+                            <span class="Details">Opposition Team</span>
+                            <input id="opposition-id" type="number" placeholder="Opposition team ID" required>
+                        </div>
+
+                        <div class="Input_Box">
+                            <span class="Details">Sports Type</span>
+                            <input id="sport-type-id" type="number" placeholder="Sports type ID" required>
+                        </div>
+
+                        <div class="Input_Box">
+                            <span class="Details">Date</span>
+                            <input id="match-date" type="datetime-local" placeholder="TP team ID" required>
+                        </div>
+
+                        <div class="Input_Box">
+                            <span class="Details">TP Score</span>
+                            <input id="tp-score" type="number" placeholder="TP Score" required>
+                        </div>
+
+                        <div class="Input_Box">
+                            <span class="Details">Oppostition Score</span>
+                            <input id="opposition-score" type="number" placeholder="Opposition Score" required>
+                        </div>
+
+                        <div class="Input_Box">
+                            <span class="Details">Match Venue</span>
+                            <input id="Match_Venue" type="text" placeholder="Match Venue" required>
+                        </div>
+
+                    </div>
+
+                    <div class="StatusPicker">
+
+                        <input type="radio" name="StatusValue" id="dot-1" value="Live">
+                        <input type="radio" name="StatusValue" id="dot-2" value="Upcoming">
+                        <input type="radio" name="StatusValue" id="dot-3" value="Full-Time">
+                        <span class="StatusTitle">Choose Status: </span>
+
+                        <div class="Category">
+                            <label for="dot-1">
+                                <span class="dot one"></span>
+                                <span class="StatusValue">Live</span>
+                            </label>
+
+                            <label for="dot-2">
+                                <span class="dot two"></span>
+                                <span class="StatusValue">Upcoming</span>
+                            </label>
+
+                            <label for="dot-3">
+                                <span class="dot three"></span>
+                                <span class="StatusValue">Full-Time</span>
+                            </label>
+                        </div>
+
+
+
+                    </div>
+
+                    <div class="button">
+                        <input type="submit" value="Post">
+
+                    </div>
+
+
+
+
+                </form>
+
+
+
+            </div>
+        </div>
+
+
+        <div class="Popup" id="Popup1">
+            <div id="Content" class="Content">
+
+                <div class="Close-btn" onclick="ToggleEditPopUp(event)">&times;</div>
+                <h1 class = "TitleEdit">Edit Match</h1>
+
+                <form action="#">
+
+                    <div class="Team_Details">
+
+                        <div class="Input_Box">
+                            <span class="Details">TP Team</span>
+                            <input id="tp-id-edit" type="number" placeholder="TP team ID" required>
+                        </div>
+
+                        <div class="Input_Box">
+                            <span class="Details">Opposition Team</span>
+                            <input id="opposition-id-edit" type="number" placeholder="Opposition team ID" required>
+                        </div>
+
+                        <div class="Input_Box">
+                            <span class="Details">Sports Type</span>
+                            <input id="sport-type-id-edit" type="number" placeholder="Sports type ID" required>
+                        </div>
+
+                        <div class="Input_Box">
+                            <span class="Details">Date</span>
+                            <input id="match-date-edit" type="datetime-local" placeholder="TP team ID" required>
+                        </div>
+
+                        <div class="Input_Box">
+                            <span class="Details">TP Score</span>
+                            <input id="tp-score-edit" type="number" placeholder="TP Score" required>
+                        </div>
+
+                        <div class="Input_Box">
+                            <span class="Details">Oppostition Score</span>
+                            <input id="opposition-score-edit" type="number" placeholder="Opposition Score" required>
+                        </div>
+
+                        <div class="Input_Box">
+                            <span class="Details">Match Venue</span>
+                            <input id="Match-Venue-edit" type="text" placeholder="Match Venue" required>
+                        </div>
+
+                        <div class="Input_Box">
+                            <span class="Details">Match Week</span>
+                            <input id="Match-Week-edit" type="number" placeholder="Match Week" required>
+                        </div>
+
+                    </div>
+
+                    <div class="StatusPickerEdit">
+
+                        <input type="radio" name="StatusValue" id="dot-4" value="Live">
+                        <input type="radio" name="StatusValue" id="dot-5" value="Upcoming">
+                        <input type="radio" name="StatusValue" id="dot-6" value="Full-Time">
+                        <span class="StatusTitleEdit">Edit Status: </span>
+
+                        <div class="CategoryEdit">
+                            <label for="dot-4">
+                                <span class="dot four"></span>
+                                <span class="StatusValue">Live</span>
+                            </label>
+
+                            <label for="dot-5">
+                                <span class="dot five"></span>
+                                <span class="StatusValue">Upcoming</span>
+                            </label>
+
+                            <label for="dot-6">
+                                <span class="dot six"></span>
+                                <span class="StatusValue">Full-Time</span>
+                            </label>
+                        </div>
+
+
+
+                    </div>
+
+                    <div class="button">
+                        <input type="submit" value="Save" onclick="saveEditedMatch(event)">
+
+                    </div>
+
+
+
+
+                </form>
+
+
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--========================================================================-->
+
+
+
+
+    <script src="AdminHomepage.js"></script>
+
+</body>
+
+</html>

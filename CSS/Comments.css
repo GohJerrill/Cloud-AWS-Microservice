@@ -1,0 +1,714 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+body {
+    background: #eceaff;
+    display: block;
+}
+
+
+
+nav {
+    background-color: black;
+    width: 1300px;
+    padding: 10px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+
+}
+
+.logo {
+    width: 120px;
+}
+
+.Settings {
+    width: 55px;
+}
+
+.UserPicture {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+nav ul {
+    width: 100vh;
+    text-align: right;
+}
+
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 10px;
+}
+
+nav ul li a {
+    font-weight: 800;
+    font-size: 25px;
+    color: white;
+    font-family: 'Montserrat';
+    text-decoration: none;
+    padding-bottom: 100px;
+}
+
+/* Duplicate this =========================================== */
+.Sub-Menu-Wrap {
+    z-index: 1000;
+    position: absolute;
+    top: 100%;
+    right: 5%;
+    width: 320px;
+    max-height: 0px;
+    overflow: hidden;
+    transition: max-height 0.5s;
+}
+
+.Sub-Menu-Wrap.open-menu {
+    max-height: 415px;
+}
+
+
+
+.Sub-Menu {
+    border-radius: 20px;
+    background: black;
+    padding: 20px;
+    margin: 10px;
+}
+
+
+
+.user-info {
+    display: flex;
+    align-items: center;
+}
+
+.user-info h3 {
+    color: white;
+    font-family: 'Montserrat';
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.user-info img {
+    width: 60px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.Sub-Menu hr {
+    border: 0;
+    height: 1px;
+    width: 100%;
+    background: #ccc;
+    margin: 15px 0 10px;
+}
+
+.sub-menu-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #525252;
+    margin: 12px 0;
+}
+
+.sub-menu-link p {
+    font-family: 'Montserrat';
+    color: white;
+    font-weight: 400;
+    width: 100%;
+
+}
+
+.sub-menu-link img {
+    width: 40px;
+    /* background: #e5e5e5;
+    border-radius: 50%; */
+    padding: 8px;
+    margin-right: 15px;
+}
+
+.sub-menu-link span {
+    font-size: 22px;
+    font-family: 'Montserrat';
+    color: #e5e5e5;
+    transition: transform 0.5s;
+}
+
+.sub-menu-link:hover span {
+    transform: translateX(5px);
+}
+
+.sub-menu-link:hover p {
+    font-weight: 800;
+}
+
+/* =================================== */
+
+
+
+.Extra_Buttons_box {
+    display: flex;
+}
+
+
+.Extra_Buttons_box {
+    margin-top: 30px;
+    margin-left: 40px;
+}
+
+.Active {
+    font-family: "Montserrat";
+    padding: 13px 40px;
+    margin-right: 27px;
+    background-color: #F0705A;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.4s;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    cursor: pointer;
+}
+
+.Passive {
+    font-family: "Montserrat";
+    padding: 13px 40px;
+    margin-right: 27px;
+    background-color: #c8d1d8;
+    color: black;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.4s;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    cursor: pointer;
+
+}
+
+.Main_Box {
+    border-radius: 25px;
+    margin-left: 30px;
+    margin-top: 20px;
+    width: 95%;
+    height: 230px;
+    background-color: white;
+    border: 3px solid black;
+}
+
+#Match_Container {
+    position: absolute;
+    top: 30%;
+    left: 26%;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 700px;
+    transition: transform 0.5 ease;
+
+}
+
+
+.Team1 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-right: 10px;
+    flex: 1;
+}
+
+.Team1_Icon {
+    width: 75px;
+    height: 75px;
+    transition: transform 0.5 ease;
+    margin-right: 20px;
+}
+
+.Team1_Name {
+    text-align: right;
+    position: absolute;
+    font-family: "Montserrat";
+    font-size: 27px;
+    font-weight: 700;
+    text-wrap: nowrap;
+}
+
+/* .Team2 {
+    height: 80px;
+    width: 80px;
+    margin: 0 10px;
+    margin-left: 100px;
+
+} */
+
+.Team2 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-left: 10px;
+    flex: 1;
+
+}
+
+.Team2_Icon {
+    width: 75px;
+    height: 75px;
+    transition: transform 0.5 ease;
+    margin-left: 20px;
+}
+
+.Team2_Name {
+    position: absolute;
+    text-align: left;
+    font-family: "Montserrat";
+    font-size: 27px;
+    font-weight: 700;
+    text-wrap: nowrap;
+}
+
+
+.Match_Details {
+    text-align: center;
+}
+
+.Date {
+    font-family: "Montserrat";
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.Status {
+    letter-spacing: 2px;
+    font-size: 30px;
+    font-family: "Montserrat";
+    font-weight: bold;
+}
+
+.location {
+    font-family: "Montserrat";
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.Comment_Box {
+    margin-top: 30px;
+    margin-left: 30px;
+    height: auto;
+    width: 95%;
+    background-color: white;
+    border: 3px solid black;
+    border-radius: 25px;
+}
+
+.Comment_Info {
+    display: flex;
+}
+
+.Comment_title {
+    font-size: 17px;
+    font-family: "Montserrat";
+    font-weight: 700;
+    margin-top: 26px;
+    margin-left: 30px;
+}
+
+.Filter_DropDown {
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+label {
+    font-size: 17px;
+    font-family: "Montserrat";
+    font-weight: 700;
+}
+
+.Filter {
+    font-size: 14px;
+    font-family: "Montserrat";
+    font-weight: 700;
+    text-align: center;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    color: black;
+    background-color: #cdccccee;
+    border: 1px solid #000000dd;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+option:hover {
+    color: white;
+}
+
+.Post {
+    display: flex;
+}
+
+#UserPostComment {
+    margin-left: 20px;
+}
+
+.User_Profile {
+    margin-bottom: 2px;
+    height: 45px;
+    width: 45px;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+
+.Username {
+    margin-top: 10px;
+    margin-left: 7px;
+    font-family: "Montserrat";
+    font-size: 23px;
+    font-weight: 700;
+}
+
+
+
+.Post input {
+    width: 85%;
+    border-radius: 10px;
+    padding: 10px;
+    padding-left: 15px;
+    border: 2px solid black;
+    background-color: #ebebebee;
+    font-size: 17px;
+    font-family: "Montserrat";
+    font-weight: 700;
+}
+
+.Button button {
+    font-family: "Montserrat";
+    padding: 13px 30px;
+    margin-left: 10px;
+    background-color: #F0705A;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.4s;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    cursor: pointer;
+}
+
+.Button button:hover {
+    transform: scale(1.15);
+}
+
+#Comments {
+    margin-top: 60px;
+    margin-left: 19px;
+}
+
+.Parents {
+    font-family: "Montserrat";
+    display: flex;
+}
+
+.User_Profile_Comment {
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+
+}
+
+.MetaData {
+    margin-left: 20px;
+}
+
+
+.FlexBox {
+    display: flex;
+    margin-bottom: -10px;
+}
+
+.Parents .Username_Comment {
+
+    font-family: "Montserrat";
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.Date_BRUH {
+    margin-left: 10px;
+    margin-top: -3.3px;
+
+}
+
+.Parents .Date {
+    margin-left: 10px;
+    color: #727272dd;
+    font-family: "Montserrat";
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.Content {
+    justify-content: flex-start;
+    width: 1200px;
+    font-family: "Montserrat";
+    font-size: 17px;
+    font-weight: 500;
+
+}
+
+.Engagements {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    margin-top: -15px;
+}
+
+.Engagements i {
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 25px;
+    width: 25px;
+}
+
+.Likes_Count {
+    font-family: "Montserrat";
+    font-size: 15px;
+    font-weight: 500;
+    padding-bottom: 6px;
+}
+
+
+
+.Reply {
+    cursor: pointer;
+    padding-bottom: 10px;
+    font-family: "Montserrat";
+    font-size: 17px;
+    font-weight: 700;
+    color: rgb(22, 22, 213);
+}
+
+.Default {
+    align-items: center;
+    margin-left: 50px;
+}
+
+.Default img {
+    margin-left: 495px;
+    height: 350px;
+    width: 350px;
+    border-radius: 50%;
+}
+
+.Default .Default_text {
+    text-align: center;
+    font-family: "Montserrat";
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.Reply_Baby {
+    margin-bottom: 20px;
+    display: none;
+}
+
+.Reply_Baby input {
+    outline: none;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    justify-content: flex-start;
+    width: 100%;
+    border: none;
+    border-bottom: 3px solid black;
+    padding-left: 8px;
+    padding-bottom: 5px;
+    font-size: 15px;
+    font-family: "Montserrat";
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+}
+
+
+.Reply_Baby input:focus {
+    outline: none;
+    text-decoration: none;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #F0705A;
+
+}
+
+.Replies {
+    margin-top: -20px;
+    cursor: pointer;
+    display: flex;
+}
+
+.Replies p {
+    margin-left: 2px;
+    margin-right: 2px;
+    font-family: "Montserrat";
+    font-size: 15px;
+    font-weight: 600;
+    color: rgb(22, 22, 213);
+}
+
+.UserControls {
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.UserControls img {
+    margin-left: 5px;
+    cursor: pointer;
+    height: 25px;
+    width: 25px;
+}
+
+.UserControls img:hover {
+    transform: scale(1.1);
+}
+
+/* ================================================= */
+
+
+
+.Edit_Baby {
+    margin-bottom: 20px;
+    display: flex;
+}
+
+.Edit_Baby input {
+    outline: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    justify-content: flex-start;
+    width: 1000px;
+    border: none;
+    border-bottom: 3px solid black;
+    padding-left: 8px;
+    padding-bottom: 5px;
+    font-size: 15px;
+    font-family: "Montserrat";
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+}
+
+
+.Edit_Baby input:focus {
+    outline: none;
+    text-decoration: none;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #F0705A;
+
+}
+
+.Edit_Baby .Button button {
+    margin-top: 10px;
+    font-family: "Montserrat";
+    padding: 13px 30px;
+    margin-left: 10px;
+    background-color: #F0705A;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.4s;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    cursor: pointer;
+}
+
+.Button button:hover {
+    transform: scale(1.15);
+}
+
+/* BURHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH */
+
+.EditReply_Baby {
+    margin-bottom: 20px;
+    display: flex;
+}
+
+.EditReply_Baby input {
+    outline: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    justify-content: flex-start;
+    width: 1000px;
+    border: none;
+    border-bottom: 3px solid black;
+    padding-left: 8px;
+    padding-bottom: 5px;
+    font-size: 15px;
+    font-family: "Montserrat";
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+}
+
+
+.EditReply_Baby input:focus {
+    outline: none;
+    text-decoration: none;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #F0705A;
+
+}
+
+.EditReply_Baby .Button button {
+    margin-top: 10px;
+    font-family: "Montserrat";
+    padding: 13px 30px;
+    margin-left: 10px;
+    background-color: #F0705A;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.4s;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    cursor: pointer;
+}
+
+.Button button:hover {
+    transform: scale(1.15);
+}
+
+/* New stuff added for the persistence likes */
+
+/* Example CSS for like icon colors */
+.liked-icon-color {
+    color: #007bff;
+    /* A blue color for liked state */
+}
+
+.unliked-icon-color {
+    color: #6c757d;
+    /* A gray color for unliked state */
+}
+
+/* Add a cursor pointer to all interactive icons for better UX */
+.fa-thumbs-up,
+.fa-thumbs-o-up,
+.fa-share,
+.cursor-pointer {
+    cursor: pointer;
+}

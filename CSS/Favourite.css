@@ -1,0 +1,426 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+body {
+    background: #eceaff;
+    display: none;
+}
+
+
+
+nav {
+    background-color: black;
+    width: 1300px;
+    padding: 10px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+
+}
+
+.logo {
+    width: 120px;
+}
+
+.Settings {
+    width: 55px;
+}
+
+.UserPicture {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+nav ul {
+    width: 100vh;
+    text-align: right;
+}
+
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 10px;
+}
+
+nav ul li a {
+    font-weight: 800;
+    font-size: 25px;
+    color: white;
+    font-family: 'Montserrat';
+    text-decoration: none;
+    padding-bottom: 100px;
+}
+
+.Sub-Menu-Wrap {
+    z-index: 1000;
+    position: absolute;
+    top: 100%;
+    right: 5%;
+    width: 320px;
+    max-height: 0px;
+    overflow: hidden;
+    transition: max-height 0.5s;
+}
+
+.Sub-Menu-Wrap.open-menu {
+    max-height: 415px;
+}
+
+
+
+.Sub-Menu {
+    border-radius: 20px;
+    background: black;
+    padding: 20px;
+    margin: 10px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+}
+
+.user-info h3 {
+    color: white;
+    font-family: 'Montserrat';
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.user-info img {
+    width: 60px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.Sub-Menu hr {
+    border: 0;
+    height: 1px;
+    width: 100%;
+    background: #ccc;
+    margin: 15px 0 10px;
+}
+
+.sub-menu-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #525252;
+    margin: 12px 0;
+}
+
+.sub-menu-link p {
+    font-family: 'Montserrat';
+    color: white;
+    font-weight: 400;
+    width: 100%;
+
+}
+
+.sub-menu-link img {
+    width: 40px;
+    /* background: #e5e5e5;
+    border-radius: 50%; */
+    padding: 8px;
+    margin-right: 15px;
+}
+
+.sub-menu-link span {
+    font-size: 22px;
+    font-family: 'Montserrat';
+    color: #e5e5e5;
+    transition: transform 0.5s;
+}
+
+.sub-menu-link:hover span {
+    transform: translateX(5px);
+}
+
+.sub-menu-link:hover p {
+    font-weight: 800;
+}
+
+.Title_Edit {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.Title {
+    font-size: 45px;
+    font-family: 'Montserrat';
+    font-weight: 900;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+
+#Edit_Button {
+    display: block;
+    font-family: 'Montserrat';
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 25px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    padding-top: 10px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 10px;
+}
+
+#Cancel_Button {
+    display: none;
+    font-family: 'Montserrat';
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 25px;
+    border: none;
+    background-color: #F0705A;
+    color: white;
+    font-size: 18px;
+    padding-top: 10px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 10px;
+
+}
+
+#Edit_Button:hover {
+    cursor: pointer;
+}
+
+.Button {
+    margin-top: 50px;
+    margin-right: 50px;
+}
+
+.Default_Box {
+    border-radius: 25px;
+    width: 95%;
+    height: auto;
+    background-color: white;
+    align-items: center;
+}
+
+.Default_Box img {
+    margin-left: 600px;
+    width: 230px;
+    height: 230px;
+}
+
+.Default_Box .Default_Text {
+    margin-left: 525px;
+    font-size: 30px;
+    font-family: 'Montserrat';
+    font-weight: 700;
+}
+
+.Default_Box2 {
+    margin-bottom: 20px;
+    padding:20px;
+    border-radius: 25px;
+    width: 93%;
+    height: 350;
+    background-color: white;
+    align-items: center;
+}
+
+.Default_Box2 img{
+    margin-left: 600px;
+    width: 230px;
+    height: 230px;
+}
+
+
+.Default_Box2 .Default_Text2 {
+    margin-left: 490px;
+    font-size: 30px;
+    font-family: 'Montserrat';
+    font-weight: 700;
+}
+
+
+
+#FlexBox {
+    gap: 80px;
+    width: 97%;
+    margin-left: 45px;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+#Favourite_Box {
+    width: 100%;
+    background-color: white;
+    padding: 5px;
+    border-radius: 25px;
+    height: 180px;
+    width: 410px;
+    color: white;
+    border: 3px solid black;
+}
+
+.Team_Info {
+    display: flex;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-bottom: 30px;
+}
+
+.Team_Info img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.Team_Info h2 {
+    line-height: 15px;
+    font-size: 20px;
+    font-family: 'Montserrat';
+    font-weight: 700;
+    color: black
+}
+
+.Favourite_Info {
+    position: relative;
+    display: flex;
+}
+
+.Added {
+    margin-left: 15px;
+    margin-right: 155px;
+    margin-top: 5px;
+}
+
+.Added h3 {
+    font-size: 18px;
+    font-family: 'Montserrat';
+    font-weight: 800;
+    margin-bottom: -10px;
+    color: black
+}
+
+.Added p {
+    font-size: 16px;
+    font-family: 'Montserrat';
+    font-weight: 400;
+    color: black
+}
+
+.Followed {
+    position: absolute;
+    margin-left: 245px;
+    margin-top: 27px;
+    font-weight: 700;
+    font-family: 'Montserrat';
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 20px;
+    padding-left: 20px;
+    color: #857575;
+    font-size: 16px;
+    border-radius: 25px;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+    border: 2px solid #F0F0F0;
+}
+
+#FlexBox2 {
+    gap: 95px;
+    width: 97%;
+    margin-left: 45px;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+.card {
+    border-radius: 25px;
+    border: 3px solid black;
+    width: 350px;
+    height: 170px;
+    background: white;
+    position: relative;
+    padding: 1.8rem;
+    transition: 0.5s ease-out;
+    overflow: visible;
+}
+
+.card_details {
+    color: black;
+    height: 100%;
+    gap: .5rem;
+    display: grid;
+    place-content: center;
+}
+
+.card_button {
+    font-family: 'Montserrat';
+    font-size: 18px;
+    font-weight: 700;
+    transform: translate(-50%, 100%);
+    border-radius: 1rem;
+    border: none;
+    background-color: #F0705A;
+    color: white;
+    font-size: 15px;
+    padding-top: 5px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 5px;
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    opacity: 0;
+    transition: 0.3s ease-out;
+    margin-bottom: 10px;
+}
+
+.card_button:hover {
+    cursor: pointer
+}
+
+.card:hover {
+    border-color: #F0705A;
+    box-shadow: 0 4px 18px 0 black;
+}
+
+.card:hover .card_button {
+    transform: translate(-50%, -15%);
+    opacity: 1;
+}
+
+.LogoBaby {
+    margin-left: 125px;
+    height: 95px;
+    width: 95px;
+}
+
+.Text_Title {
+    font-family: 'Montserrat';
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 125px;
+}
+
+.Delete {
+    display: none;
+    position: absolute;
+    height: 50px;
+    height: 50px;
+    margin-left: 383px;
+    margin-top: -20px;
+}
+
+.Delete:hover {
+    transform: scale(1.05);
+}
